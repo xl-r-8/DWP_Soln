@@ -387,7 +387,7 @@ Consumers / Downstream Services
 
 ### Built with passion, persistence, and lots of debugging ☕
 
-#### Crafted by **Pranav Jarande**
+
 
 ⭐ Feel free to fork, improve, and add your own innovations to this project.
 If you found this repository useful, consider giving it a star!
